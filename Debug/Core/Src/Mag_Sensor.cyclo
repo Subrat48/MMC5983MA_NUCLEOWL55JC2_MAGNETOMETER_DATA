@@ -1,0 +1,7 @@
+../Core/Src/Mag_Sensor.c:17:9:MMC5983MA_ReadReg	1
+../Core/Src/Mag_Sensor.c:33:6:MMC5983MA_WriteReg	1
+../Core/Src/Mag_Sensor.c:47:5:MMC5983MA_Init	2
+../Core/Src/Mag_Sensor.c:70:6:MMC5983MA_Trigger	1
+../Core/Src/Mag_Sensor.c:75:9:mag_id	1
+../Core/Src/Mag_Sensor.c:82:9:temp	1
+../Core/Src/Mag_Sensor.c:98:6:MMC5983MA_ReadData	1
